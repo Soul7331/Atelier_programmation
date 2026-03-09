@@ -70,3 +70,18 @@ e3.afficherInformations()
 v1.afficherInformations()
 v2.afficherInformations()
 v3.afficherInformations()
+
+print("===== AFFECTATION DES VOITURES =====")
+
+e1.affecterVoiture(v1)
+e2.affecterVoiture(v2)
+
+print("\n===== AFFICHAGE APRÈS AFFECTATION =====")
+
+e1.afficherInformations()
+e2.afficherInformations()
+e3.afficherInformations()
+
+v1.afficherInformations()
+v2.afficherInformations()
+v3.afficherInformations()
