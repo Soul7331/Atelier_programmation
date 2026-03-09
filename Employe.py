@@ -50,3 +50,13 @@ def retirerVoiture(self):
     self.voitureService = None
 
     print(f"La voiture {voiture.matricule} a été retirée de {self.prenom} {self.nom}.")
+from voiture import Voiture
+
+
+e1 = Employe("PER12345", "Diallo", "Moussa")
+e2 = Employe("PER67890", "Traore", "Aminata")
+e3 = Employe("PER24680", "Kone", "Souleymane")
+
+v1 = Voiture("AA-111", 2020, "Toyota", 45000)
+v2 = Voiture("BB-222", 2022, "Honda", 18000)
+v3 = Voiture("CC-333", 2019, "Ford", 72000)
