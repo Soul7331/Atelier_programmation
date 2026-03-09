@@ -85,3 +85,17 @@ e3.afficherInformations()
 v1.afficherInformations()
 v2.afficherInformations()
 v3.afficherInformations()
+
+print("\n===== RETRAIT D'UNE VOITURE =====")
+
+e1.retirerVoiture()
+
+print("\n===== AFFICHAGE APRÈS RETRAIT =====")
+
+e1.afficherInformations()
+v1.afficherInformations()
+
+print("\n===== TEST DES RÈGLES =====")
+
+e3.affecterVoiture(v2)
+e2.affecterVoiture(v3)
