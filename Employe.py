@@ -60,3 +60,13 @@ e3 = Employe("PER24680", "Kone", "Souleymane")
 v1 = Voiture("AA-111", 2020, "Toyota", 45000)
 v2 = Voiture("BB-222", 2022, "Honda", 18000)
 v3 = Voiture("CC-333", 2019, "Ford", 72000)
+
+print("===== AFFICHAGE INITIAL =====")
+
+e1.afficherInformations()
+e2.afficherInformations()
+e3.afficherInformations()
+
+v1.afficherInformations()
+v2.afficherInformations()
+v3.afficherInformations()
